@@ -87,4 +87,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1004-max-consecutive-ones-iii](https://github.com/palprakruti-max/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/palprakruti-max/Leetcode/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
